@@ -20,12 +20,12 @@ O backend gerencia dados de ONGs, usuários e integrações externas, como mapas
 
 ## Tecnologias Utilizadas
 
-- [NestJS](https://nestjs.com/) (Node.js framework)
+- [NestJS](https://nestjs.com/) 
 - [MongoDB](https://www.mongodb.com/)
 - [Mongoose](https://mongoosejs.com/)
-- [Swagger](https://swagger.io/) (documentação de API)
+- [Swagger](https://swagger.io/) 
 - [Docker](https://www.docker.com/)
-- [Jest](https://jestjs.io/) (testes)
+- [Jest](https://jestjs.io/) 
 
 ## Instalação
 
